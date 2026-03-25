@@ -1,0 +1,23 @@
+# Data
+Data/*.csv
+Data/*.parquet
+
+# Artifacts and outputs
+artifacts/
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+.env
+.fred_api_key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+
+# Scratch files
+.notebook_dump.txt
